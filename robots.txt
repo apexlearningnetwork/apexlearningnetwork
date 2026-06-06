@@ -1,0 +1,9 @@
+# Robots.txt for Apex Learning Network Education Consultancy Website
+# Specifying crawler guidelines
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /drafts/
+
+Sitemap: https://www.apexlearningnetwork.com/sitemap.xml
